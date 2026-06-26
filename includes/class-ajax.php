@@ -88,13 +88,15 @@ class AdocaoPets_Ajax {
         $html  = '';
         $pagination = '';
 
-        if ( $query->have_posts() ) {
-            ob_start();
-            while ( $query->have_posts() ) {
-                $query->the_post();
-                AdocaoPets_Shortcode::render_card( get_the_ID() );
-            }
-            $html = ob_get_clean();
+		if ( $query->have_posts() ) {
+			ob_start();
+			echo '<div class="adocao-grid">';
+			while ( $query->have_posts() ) {
+				$query->the_post();
+				AdocaoPets_Shortcode::render_card( get_the_ID() );
+			}
+			echo '</div>';
+			$html = ob_get_clean();
 
             $total   = $query->max_num_pages;
             $current = $paged;
