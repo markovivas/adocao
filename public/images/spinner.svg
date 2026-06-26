@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <circle cx="12" cy="12" r="10" stroke="#e0e0e0" stroke-width="3" fill="none"/>
+  <path d="M12 2a10 10 0 0 1 10 10" stroke="#4CAF50" stroke-width="3" stroke-linecap="round" fill="none">
+    <animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="1s" repeatCount="indefinite"/>
+  </path>
+</svg>
